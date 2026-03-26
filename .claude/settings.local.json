@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(CONCEPTS=\"/Users/wangyuan/Desktop/AI/x. ai_automation/AI_paper_reading/论文笔记/_概念\")",
+      "Bash(__NEW_LINE_14ff02d04019d1cb__ mkdir:*)",
+      "Bash(__NEW_LINE_14ff02d04019d1cb__ echo:*)",
+      "Read(//Users/wangyuan/Desktop/AI/x. ai_tool/dailypaper-skills-main/**)",
+      "Skill(paper-reader)",
+      "Bash(ls:*)",
+      "Read(//Users/wangyuan/.claude/skills/**)",
+      "Bash(python3 _shared/generate_concept_mocs.py)",
+      "Bash(python3 _shared/generate_paper_mocs.py)"
+    ]
+  }
+}
